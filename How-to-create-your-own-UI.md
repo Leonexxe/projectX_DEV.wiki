@@ -20,7 +20,7 @@ support for a language means that we provide some code that for example handles 
 if you wanna see what we mean just look at the code in [/BYUI/c++](https://github.com/Leonexxe/projectX_DEV/tree/main/BYUI/c%2B%2B) and you will probably see why we want to spare you that, and now this is just my personal opinion as the author of this page and the author of (as of right now) all of the code in [/BYUI/c++](https://github.com/Leonexxe/projectX_DEV/tree/main/BYUI/c%2B%2B) writing this was a big pain in the a** that i don't want other's to go through.
 
 # What do i need to create my own UI?
-This depends entirely on what language you use, you are obviously gonna a PC or atleast a workstation you can connect to remotely and in which you can write code but we are just gonna assume that if you are looking at this wiki that you already have that part sorted out.
+This depends entirely on what language you use, you are obviously gonna have to have a PC or atleast a workstation you can connect to remotely and in which you can write code but we are just gonna assume that if you are looking at this wiki that you already have that part sorted out.
 now I as the author am just gonna list a bunch of things for a bunch of languages of the top of my head.
 ### C++
 * A Compiler (I would recommend Clang or MSVC but we will get to that part later.)
