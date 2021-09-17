@@ -1,8 +1,8 @@
 # first things first
-## Which languages are supported?
+## Which languages can i use?
 well, since the CLI is running a server that any programm running on localhost can connect to, you can use any language, you just have to be able to connect to 127.0.0.1:6001 (localhost on port 6001).
 
-## Which languages are officially supported?
+## Which languages are supported?
 ### currently we support
 * c++
 ### but there is support comming for
